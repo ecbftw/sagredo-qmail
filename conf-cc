@@ -1,3 +1,3 @@
-cc -O2 -g -DEXTERNAL_TODO -DTLS=20231230 -DDEPRECATED_FUNCTIONS_REMOVED
+cc -O2 -g -DEXTERNAL_TODO -DTLS=20231230 -DDEPRECATED_FUNCTIONS_REMOVED -fstack-protector-strong -fstack-clash-protection -fcf-protection=full -D_FORTIFY_SOURCE=3 -ftrivial-auto-var-init=zero -fno-strict-overflow -fno-strict-aliasing -fno-delete-null-pointer-checks -Wformat -Wformat-security
 
 This will be used to compile .c files.
